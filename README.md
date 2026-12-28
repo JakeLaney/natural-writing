@@ -68,10 +68,17 @@ The brief was a few facts about moving a nightly job from Kubernetes to cron. Th
 >
 > It's been 71 nights on the one box and the job's failed once. I let the disk fill up. That one's on me.
 
+## Does it work?
+
+On 30 authors it was given ten samples each for, `draft.py` produced text that matched the right author 45% of the time,
+against 27% for a plain prompt to the same model and 53% for the author's real writing. Made-up claims fell from 1.00 to
+0.27 per piece. An earlier, smaller run pointed the same way but missed its pass mark.
+[Method, both results and limits](evals/README.md).
+
 ## What we don't know
 
-- The skill as a whole has not been tested on human readers. Each step has a source or is marked as judgment in
-  [the evidence notes](skills/natural-writing/references/evidence.md).
+- Whether people prefer reading it. Nobody has tested that yet, or the full skill run by an agent. Each step has a
+  source or is marked as judgment in [the evidence notes](skills/natural-writing/references/evidence.md).
 - In a small trial, a current model given a detailed brief already wrote well without the skill. Expect the most from
   the brief and the voice samples, and less from everything else.
 - The fact check catches changed numbers, names, links and quotes. It misses invented feelings, causes and roles.

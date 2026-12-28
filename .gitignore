@@ -3,3 +3,5 @@ __pycache__/
 voices/*
 !voices/example/
 *.jsonl
+
+evals/out/

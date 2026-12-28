@@ -13,4 +13,5 @@ What the skill's advice rests on, checked December 2026. "Preprint" means not ye
 
 **Where this is judgment, not evidence.** No study found here shows that adding a second vendor's draft improves
 writing for human readers. The skill offers it because independent drafts give the author a real choice. The list of
-things to cut in step 5 is editorial experience, and the skill as a whole has not been tested on human readers.
+things to cut in step 5 is editorial experience, and the skill as a whole has not been tested on human readers. The drafting script has been tested for matching an
+author's voice (`evals/` in the repository).
