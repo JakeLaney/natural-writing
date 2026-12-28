@@ -11,8 +11,11 @@ for d in map(Path, sys.argv[2:]):
     plain, voice = (json.loads((d / f"{a}.json").read_text()) for a in ("plain", "voice"))
     pool += zip(plain, voice)
 pairs = [[["plain", p], ["voice", v]] for p, v in R.sample(pool, 12)]
-for p in pairs:
-    R.shuffle(p)
+sides = [0, 1] * 6  # each version is on the left six times
+R.shuffle(sides)
+for p, swap in zip(pairs, sides):
+    if swap:
+        p.reverse()
 data = json.dumps(pairs, ensure_ascii=False).replace("<", "\\u003c")
 Path(sys.argv[1]).write_text("""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Which would you rather read?</title><style>
