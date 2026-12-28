@@ -1,0 +1,5 @@
+.git
+.env
+voices
+*.jsonl
+**/__pycache__

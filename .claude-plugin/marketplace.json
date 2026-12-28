@@ -1,0 +1,6 @@
+{
+  "name": "natural-writing",
+  "description": "One skill: write prose that reads like a person wrote it.",
+  "owner": { "name": "Jake Laney" },
+  "plugins": [{ "name": "natural-writing", "source": "./" }]
+}

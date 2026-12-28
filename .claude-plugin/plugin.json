@@ -1,0 +1,10 @@
+{
+  "name": "natural-writing",
+  "description": "Write prose that reads like a person wrote it: real details, the author's voice, parallel drafts from a second model, one light edit.",
+  "version": "0.1.0",
+  "author": { "name": "Jake Laney" },
+  "homepage": "https://github.com/JakeLaney/natural-writing",
+  "repository": "https://github.com/JakeLaney/natural-writing",
+  "license": "MIT",
+  "keywords": ["writing", "voice", "editing", "style", "prose"]
+}
