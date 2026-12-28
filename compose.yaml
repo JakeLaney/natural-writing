@@ -2,7 +2,7 @@ services:
   natural-writing:
     build: .
     env_file: .env
-    ports: ["127.0.0.1:8080:8080"]
+    ports: ["127.0.0.1:${HOST_PORT:-8080}:8080"]
     volumes: ["./voices:/voices:ro"]
     # Lets the container reach a model server running on this machine.
     extra_hosts: ["host.docker.internal:host-gateway"]
